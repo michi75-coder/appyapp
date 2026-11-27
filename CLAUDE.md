@@ -1,6 +1,6 @@
 # appyapp — contexte pour Claude
 
-Site vitrine d'Appyapp (Astro, GitHub Pages). Le `README.md` décrit l'organisation et les commandes.
+Site vitrine d'Appyapp (Astro, Cloudflare Pages, `appyapp.app`). Le `README.md` décrit l'organisation et les commandes.
 
 - Réponses en français ; code, commentaires et messages de commit en anglais.
 - **Commits** : `git -c user.name="Nicolas Coulon" -c user.email="ncoulon75@gmail.com" commit`.

@@ -135,8 +135,8 @@ export const en: Dictionary = {
       },
     ],
     legal: "Terms and privacy",
-    legalUrl: "https://michi75-coder.github.io/sunory-legal/en/",
-    supportUrl: "https://michi75-coder.github.io/sunory-legal/en/support.html",
+    legalUrl: "https://sunory.appyapp.app/en/",
+    supportUrl: "https://sunory.appyapp.app/en/support.html",
   },
   aquashot: {
     title: "AquaShot, drink enough water, simply",
@@ -239,6 +239,6 @@ export const en: Dictionary = {
       },
     ],
     legal: "Terms and privacy",
-    legalUrl: "https://michi75-coder.github.io/aqua-shot-legal/en/",
+    legalUrl: "https://aquashot.appyapp.app/en/",
   },
 };

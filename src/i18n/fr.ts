@@ -134,8 +134,8 @@ export const fr = {
       },
     ],
     legal: "Conditions et confidentialité",
-    legalUrl: "https://michi75-coder.github.io/sunory-legal/",
-    supportUrl: "https://michi75-coder.github.io/sunory-legal/support.html",
+    legalUrl: "https://sunory.appyapp.app/",
+    supportUrl: "https://sunory.appyapp.app/support.html",
   },
   aquashot: {
     title: "AquaShot, boire assez d'eau, simplement",
@@ -238,7 +238,7 @@ export const fr = {
       },
     ],
     legal: "Conditions et confidentialité",
-    legalUrl: "https://michi75-coder.github.io/aqua-shot-legal/",
+    legalUrl: "https://aquashot.appyapp.app/",
   },
 };
 
