@@ -1,7 +1,7 @@
 # Appyapp — site
 
 Site vitrine d'Appyapp (Sunory, AquaShot), construit avec [Astro](https://astro.build) et publié
-sur GitHub Pages : https://michi75-coder.github.io/appyapp/
+par Cloudflare Pages : https://appyapp.app
 
 ## Travailler sur le site
 
@@ -28,8 +28,9 @@ yarn preview    # dist/ servi en local, comme en ligne
 
 ## Publication
 
-`.github/workflows/deploy.yml` construit et publie le site à chaque push sur `main`. Réglage
-GitHub : Settings → Pages → Source : **GitHub Actions**.
+Cloudflare Pages (compte appyapp) construit et publie le site à chaque push sur `main`. Réglages
+du projet : framework preset **Astro**, build command `yarn build`, build output directory
+`dist`, variable d'environnement `NODE_VERSION` = `24`. Domaine personnalisé : `appyapp.app`.
 
-Un domaine à soi : `site` dans `astro.config.mjs` devient ce domaine, `base` disparaît, et un
-fichier `public/CNAME` le déclare à GitHub Pages.
+Les pages légales de chaque app sont publiées depuis le dépôt de l'app (dossier `legal/`), sur
+`<app>.appyapp.app` : le site n'y fait que des liens.
