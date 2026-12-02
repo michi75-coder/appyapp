@@ -21,8 +21,9 @@ export const en: Dictionary = {
     scrollCue: "Scroll to follow the sun",
     bridge: "And when the sun beats down, remember to drink.",
     discover: "Discover",
-    closingTitle: "Made with care.",
-    closingText: "Each Appyapp app does one thing, and does it well.",
+    closingTitle: "Your privacy isn't the price.",
+    closingText:
+      "No account, no ads, no data sold: our apps don't know who you are. They're here to be useful, every day.",
   },
   sunory: {
     title: "Sunory, the sun's path wherever you are",

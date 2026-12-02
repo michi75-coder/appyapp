@@ -19,8 +19,9 @@ export const fr = {
     scrollCue: "Fais défiler pour suivre le soleil",
     bridge: "Et quand le soleil tape, pense à boire.",
     discover: "Découvrir",
-    closingTitle: "Faites avec soin.",
-    closingText: "Chaque app d'Appyapp fait une chose, et la fait bien.",
+    closingTitle: "Ta vie privée n'est pas le prix à payer.",
+    closingText:
+      "Pas de compte, pas de pub, pas de données revendues : nos apps ne savent pas qui tu es. Elles sont là pour t'être utiles, chaque jour.",
   },
   sunory: {
     title: "Sunory, la course du soleil où que tu sois",
