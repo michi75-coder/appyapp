@@ -15,9 +15,6 @@ const imageAt = (relativePath: string) => {
   return image;
 };
 
-// TODO before merging: ZapProof's Apple ID, from App Store Connect (App information → Apple ID).
-const ZAPPROOF_APP_STORE_URL = "https://apps.apple.com/app/zapproof";
-
 type AppInfo = {
   name: string;
   appStoreUrl: string;
@@ -55,7 +52,7 @@ export const apps: Record<AppSlug, AppInfo> = {
   },
   zapproof: {
     name: "ZapProof",
-    appStoreUrl: ZAPPROOF_APP_STORE_URL,
+    appStoreUrl: "https://apps.apple.com/app/id6839283810",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ncoulon.zapproof",
     icon: imageAt("zapproof/icon.png"),
     storeShots: [
