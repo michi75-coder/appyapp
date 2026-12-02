@@ -66,7 +66,7 @@ export const en: Dictionary = {
         ],
       },
       {
-        screen: "compass",
+        screen: "mapArc",
         title: "The map and building shadows",
         text: "Tilt the map: the sun's arc rises in 3D above the city, and the shadows of buildings turn as the hours go by.",
         points: [

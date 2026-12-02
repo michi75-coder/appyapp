@@ -30,7 +30,7 @@ export const apps: Record<AppSlug, AppInfo> = {
     appStoreUrl: "https://apps.apple.com/app/id6822782301",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ncoulon.sunory",
     icon: imageAt("sunory/icon.png"),
-    storeShots: ["01-coast", "02-apartment", "03-mountain", "04-village", "05-sun", "06-compass"],
+    storeShots: ["01-coast", "02-mapArc", "03-apartment", "04-mountain", "05-village", "06-sun"],
   },
   aquashot: {
     name: "AquaShot",

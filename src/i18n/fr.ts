@@ -64,7 +64,7 @@ export const fr = {
         ],
       },
       {
-        screen: "compass",
+        screen: "mapArc",
         title: "La carte et l'ombre des bâtiments",
         text: "Incline la carte : l'arc du soleil s'élève en 3D au-dessus de la ville, et l'ombre des immeubles tourne au fil des heures.",
         points: [
