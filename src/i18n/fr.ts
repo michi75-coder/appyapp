@@ -2,7 +2,7 @@ export const fr = {
   lang: "fr",
   otherLanguageLabel: "English",
   otherLanguageShort: "EN",
-  nav: { home: "Accueil", sunory: "Sunory", aquashot: "AquaShot" },
+  nav: { home: "Accueil", sunory: "Sunory", aquashot: "AquaShot", zapproof: "ZapProof" },
   stores: { appStoreSmall: "Télécharger dans", playSmall: "Disponible sur" },
   footer: {
     contact: "Une question, une idée ? Écris-nous :",
@@ -13,14 +13,15 @@ export const fr = {
   home: {
     title: "Appyapp, des apps utiles qui respectent ta vie privée",
     description:
-      "Appyapp conçoit des apps soignées pour le quotidien : Sunory pour suivre le soleil, AquaShot pour boire assez d'eau.",
+      "Appyapp conçoit des apps soignées pour le quotidien : Sunory pour suivre le soleil, AquaShot pour boire assez d'eau, ZapProof pour déjouer les arnaques.",
     heroTitle: "Des apps utiles, qui respectent ta vie privée.",
     heroText: "Appyapp conçoit des apps soignées pour le quotidien.",
     scrollCue: "Fais défiler pour suivre le soleil",
     bridge: "Et quand le soleil tape, pense à boire.",
     discover: "Découvrir",
-    closingTitle: "Faites avec soin.",
-    closingText: "Chaque app d'Appyapp fait une chose, et la fait bien.",
+    closingTitle: "Ta vie privée n'est pas le prix à payer.",
+    closingText:
+      "Pas de compte, pas de pub, pas de données revendues : nos apps ne savent pas qui tu es. Elles sont là pour t'être utiles, chaque jour.",
   },
   sunory: {
     title: "Sunory, la course du soleil où que tu sois",
@@ -239,6 +240,122 @@ export const fr = {
     ],
     legal: "Conditions et confidentialité",
     legalUrl: "https://aquashot.appyapp.app/",
+  },
+  zapproof: {
+    title: "ZapProof, vérifie avant de cliquer",
+    description:
+      "ZapProof te dit en quelques secondes si un SMS, un e-mail ou un QR code est une arnaque, et quoi faire. Il surveille aussi tes adresses e-mail et te prévient d'une fuite.",
+    tagline: "Déjouer les arnaques",
+    lead: "Un message louche ? En quelques secondes, tu sais si c'est une arnaque.",
+    detail:
+      "Partage une capture d'écran, colle un message ou scanne un QR code : ZapProof le lit, vérifie ses liens et te dit quoi faire, en mots simples. Il surveille aussi tes adresses e-mail et te prévient quand l'une d'elles apparaît dans une fuite.",
+    price:
+      "3 analyses offertes pour essayer. L'abonnement, mensuel ou annuel, ajoute jusqu'à 5 analyses par jour, la surveillance de 5 adresses e-mail et les alertes de fuite.",
+    steps: [
+      {
+        screen: "verdict",
+        title: "Un verdict clair",
+        text: "Arnaque, douteux ou fiable : le verdict se lit en mots, avec ce qui l'a trahi.",
+        points: [
+          "Les signes repérés dans le message",
+          "Quoi faire, étape par étape",
+          "Le signalement officiel, quand ton pays en a un",
+        ],
+      },
+      {
+        screen: "checking",
+        title: "Partage, c'est tout",
+        text: "Depuis Messages, WhatsApp ou ta messagerie, partage la capture à ZapProof : il la lit pour toi.",
+        points: [
+          "Jusqu'à 5 captures pour un long e-mail",
+          "Les liens comparés aux listes de sites dangereux",
+          "Un site créé il y a quelques jours est signalé",
+        ],
+      },
+      {
+        screen: "email-camille",
+        title: "Tes adresses surveillées",
+        text: "Ajoute tes adresses e-mail et celles de tes proches : ZapProof te prévient quand l'une d'elles apparaît dans une fuite.",
+        points: [
+          "Ce qui a fuité, et ce que ça veut dire",
+          "Une alerte à chaque nouvelle fuite",
+          "Les données de Have I Been Pwned",
+        ],
+      },
+      {
+        screen: "summary-dashboard",
+        title: "Ton bilan",
+        text: "Les arnaques évitées, mois après mois, calculées sur ton téléphone.",
+        points: [
+          "Le détail par type d'arnaque",
+          "Tes dernières vérifications",
+          "Un historique chiffré, sans le contenu des messages",
+        ],
+      },
+    ],
+    featuresTitle: "Ce que fait ZapProof",
+    features: [
+      {
+        title: "Captures, SMS et e-mails",
+        text: "Partage une capture depuis n'importe quelle app, ou colle le texte d'un SMS. Pour un e-mail, ZapProof montre l'adresse réelle de l'expéditeur, celle qui se cache derrière un nom connu.",
+      },
+      {
+        title: "Les liens vérifiés",
+        text: "Chaque lien est comparé aux listes de sites dangereux de Google, et un site enregistré il y a moins d'un mois est signalé.",
+      },
+      {
+        title: "Les QR codes",
+        text: "Scanne un QR code douteux : son contenu est vérifié sans jamais être ouvert.",
+      },
+      {
+        title: "La surveillance des fuites",
+        text: "Jusqu'à 5 adresses e-mail, revérifiées dès qu'une nouvelle fuite est publiée, avec une alerte et quoi faire.",
+      },
+      {
+        title: "Tes mots de passe",
+        text: "Vérifie si un mot de passe circule dans des fuites, sans qu'il quitte ton téléphone. Gratuit.",
+      },
+      {
+        title: "Le guide des arnaques",
+        text: "Les arnaques du moment et les bons réflexes, expliqués simplement, avec les services officiels de ton pays. Gratuit.",
+      },
+    ],
+    trustTitle: "Pensé pour tout le monde",
+    trustText:
+      "Des mots simples, du texte lisible, une action évidente par écran. Et toujours une issue : appeler un proche, passer par le site officiel.",
+    privacyTitle: "Ta vie privée",
+    privacyText:
+      "Aucun compte, aucune publicité. Le message que tu fais vérifier est analysé puis oublié : ni lui ni tes captures ne sont gardés. Ton historique reste sur ton téléphone, chiffré.",
+    galleryTitle: "En images",
+    faqTitle: "Questions fréquentes",
+    faq: [
+      {
+        question: "Comment ZapProof juge-t-il un message ?",
+        answer:
+          "Une intelligence artificielle lit le message et ses signes d'arnaque, ses liens sont comparés aux listes de sites dangereux de Google, et l'âge des sites est contrôlé. Une analyse automatique peut se tromper : au moindre doute, passe par le site ou l'appli officielle.",
+      },
+      {
+        question: "Mes messages sont-ils gardés ?",
+        answer:
+          "Non. Le message et les captures servent à l'analyse, puis sont oubliés. Seul le résultat (arnaque, douteux ou fiable) reste dans ton historique, sur ton téléphone.",
+      },
+      {
+        question: "Est-ce un abonnement ?",
+        answer:
+          "3 analyses sont offertes pour essayer, ainsi que la vérification des mots de passe et le guide des arnaques. L'abonnement, mensuel ou annuel, débloque le reste ; il se résilie à tout moment depuis ton compte de la boutique.",
+      },
+      {
+        question: "Sur quels appareils ?",
+        answer: "iPhone et téléphones Android.",
+      },
+      {
+        question: "Dans quelles langues ?",
+        answer: "Français, anglais, allemand, espagnol, italien et portugais.",
+      },
+    ],
+    legal: "Conditions et confidentialité",
+    legalUrl: "https://zapproof.appyapp.app/",
+    supportUrl: "https://zapproof.appyapp.app/support.html",
   },
 };
 

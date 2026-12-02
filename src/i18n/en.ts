@@ -4,7 +4,7 @@ export const en: Dictionary = {
   lang: "en",
   otherLanguageLabel: "Français",
   otherLanguageShort: "FR",
-  nav: { home: "Home", sunory: "Sunory", aquashot: "AquaShot" },
+  nav: { home: "Home", sunory: "Sunory", aquashot: "AquaShot", zapproof: "ZapProof" },
   stores: { appStoreSmall: "Download on the", playSmall: "Get it on" },
   footer: {
     contact: "A question, an idea? Write to us:",
@@ -15,14 +15,15 @@ export const en: Dictionary = {
   home: {
     title: "Appyapp, useful apps that respect your privacy",
     description:
-      "Appyapp makes carefully built apps for everyday life: Sunory to follow the sun, AquaShot to drink enough water.",
+      "Appyapp makes carefully built apps for everyday life: Sunory to follow the sun, AquaShot to drink enough water, ZapProof to outsmart scams.",
     heroTitle: "Useful apps that respect your privacy.",
     heroText: "Appyapp makes carefully built apps for everyday life.",
     scrollCue: "Scroll to follow the sun",
     bridge: "And when the sun beats down, remember to drink.",
     discover: "Discover",
-    closingTitle: "Made with care.",
-    closingText: "Each Appyapp app does one thing, and does it well.",
+    closingTitle: "Your privacy isn't the price.",
+    closingText:
+      "No account, no ads, no data sold: our apps don't know who you are. They're here to be useful, every day.",
   },
   sunory: {
     title: "Sunory, the sun's path wherever you are",
@@ -240,5 +241,121 @@ export const en: Dictionary = {
     ],
     legal: "Terms and privacy",
     legalUrl: "https://aquashot.appyapp.app/en/",
+  },
+  zapproof: {
+    title: "ZapProof, check before you click",
+    description:
+      "ZapProof tells you in seconds whether a text, an email or a QR code is a scam, and what to do. It also watches your email addresses and warns you of a breach.",
+    tagline: "Outsmart scams",
+    lead: "A suspicious message? In seconds, you know if it's a scam.",
+    detail:
+      "Share a screenshot, paste a message or scan a QR code: ZapProof reads it, checks its links and tells you what to do, in plain words. It also watches your email addresses and warns you when one of them turns up in a breach.",
+    price:
+      "3 free analyses to try it. The subscription, monthly or yearly, adds up to 5 analyses a day, monitoring of 5 email addresses and breach alerts.",
+    steps: [
+      {
+        screen: "verdict",
+        title: "A clear answer",
+        text: "Scam, doubtful or trustworthy: the answer is in words, with what gave it away.",
+        points: [
+          "The signs spotted in the message",
+          "What to do, step by step",
+          "The official way to report it, where your country has one",
+        ],
+      },
+      {
+        screen: "checking",
+        title: "Just share it",
+        text: "From Messages, WhatsApp or your email app, share the screenshot with ZapProof: it reads it for you.",
+        points: [
+          "Up to 5 screenshots for a long email",
+          "Links checked against lists of dangerous sites",
+          "A site created a few days ago is flagged",
+        ],
+      },
+      {
+        screen: "email-camille",
+        title: "Your addresses, watched",
+        text: "Add your email addresses and your family's: ZapProof warns you when one of them turns up in a breach.",
+        points: [
+          "What leaked, and what it means",
+          "An alert for every new breach",
+          "Data from Have I Been Pwned",
+        ],
+      },
+      {
+        screen: "summary-dashboard",
+        title: "Your summary",
+        text: "The scams you avoided, month after month, worked out on your phone.",
+        points: [
+          "The details by type of scam",
+          "Your latest checks",
+          "An encrypted history, without the messages themselves",
+        ],
+      },
+    ],
+    featuresTitle: "What ZapProof does",
+    features: [
+      {
+        title: "Screenshots, texts and emails",
+        text: "Share a screenshot from any app, or paste a text message. For an email, ZapProof shows the sender's real address, the one hiding behind a well-known name.",
+      },
+      {
+        title: "Links checked",
+        text: "Every link is checked against Google's lists of dangerous sites, and a site registered less than a month ago is flagged.",
+      },
+      {
+        title: "QR codes",
+        text: "Scan a dodgy QR code: its content is checked without ever being opened.",
+      },
+      {
+        title: "Breach monitoring",
+        text: "Up to 5 email addresses, checked again as soon as a new breach is published, with an alert and what to do.",
+      },
+      {
+        title: "Your passwords",
+        text: "Check whether a password circulates in breaches, without it leaving your phone. Free.",
+      },
+      {
+        title: "The scam guide",
+        text: "Today's scams and good habits, explained simply, with your country's official services. Free.",
+      },
+    ],
+    trustTitle: "Made for everyone",
+    trustText:
+      "Plain words, readable text, one obvious action per screen. And always a way out: call someone close, go through the official website.",
+    privacyTitle: "Your privacy",
+    privacyText:
+      "No account, no ads. The message you have checked is analysed, then forgotten: neither it nor your screenshots are kept. Your history stays on your phone, encrypted.",
+    galleryTitle: "In pictures",
+    faqTitle: "Frequently asked questions",
+    faq: [
+      {
+        question: "How does ZapProof judge a message?",
+        answer:
+          "An artificial intelligence reads the message and its signs of a scam, its links are checked against Google's lists of dangerous sites, and the sites' age is checked. An automatic analysis can be wrong: when in doubt, go through the official website or app.",
+      },
+      {
+        question: "Are my messages kept?",
+        answer:
+          "No. The message and the screenshots are used for the analysis, then forgotten. Only the result (scam, doubtful or trustworthy) stays in your history, on your phone.",
+      },
+      {
+        question: "Is it a subscription?",
+        answer:
+          "3 analyses are free to try it, as are the password check and the scam guide. The subscription, monthly or yearly, unlocks the rest; you can cancel it at any time from your store account.",
+      },
+      {
+        question: "On which devices?",
+        answer: "iPhone and Android phones.",
+      },
+      {
+        question: "In which languages?",
+        answer: "French, English, German, Spanish, Italian and Portuguese.",
+      },
+    ],
+    legal: "Terms and privacy",
+    legalUrl: "https://zapproof.appyapp.app/en/",
+    supportUrl: "https://zapproof.appyapp.app/en/support.html",
   },
 };

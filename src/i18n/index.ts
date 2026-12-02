@@ -2,7 +2,9 @@ import { en } from "./en";
 import { type Dictionary, fr } from "./fr";
 
 export type Language = "fr" | "en";
-export type AppSlug = "sunory" | "aquashot";
+export type AppSlug = "sunory" | "aquashot" | "zapproof";
+/** In the site's order: home page chapters, menu, the other apps at the end of a page. */
+export const APP_SLUGS: AppSlug[] = ["sunory", "aquashot", "zapproof"];
 export type PageKey = "home" | AppSlug;
 
 export const dictionaries: Record<Language, Dictionary> = { fr, en };

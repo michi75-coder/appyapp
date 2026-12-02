@@ -17,6 +17,8 @@
   --lagoon-deep: #2f6fd0;
   --abyss: #150f33;
   --violet: #6c55e0;
+  --ink: #0e0f10;
+  --emerald: #4fa98a;
   --font-display: "Bricolage Grotesque Variable", "Avenir Next", system-ui, sans-serif;
   --font-text: "Instrument Sans Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --page-gutter: clamp(20px, 5vw, 64px);

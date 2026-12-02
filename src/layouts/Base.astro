@@ -4,7 +4,7 @@ import "@fontsource-variable/instrument-sans";
 import "../styles/global.css";
 
 import { CONTACT_EMAIL, contactMailto } from "../data/site";
-import { dictionaries, type Language, otherLanguage, type PageKey, pagePath } from "../i18n";
+import { APP_SLUGS, dictionaries, type Language, otherLanguage, type PageKey, pagePath } from "../i18n";
 
 type Props = {
   language: Language;
@@ -60,12 +60,13 @@ const year = new Date().getFullYear();
       <div class="wrap">
         <a class="brand" href={pagePath(language, "home")}>Appyapp</a>
         <nav class="site-nav" aria-label="Appyapp">
-          <a class="nav-app" href={pagePath(language, "sunory")} aria-current={page === "sunory" ? "page" : undefined}>
-            {dictionary.nav.sunory}
-          </a>
-          <a class="nav-app" href={pagePath(language, "aquashot")} aria-current={page === "aquashot" ? "page" : undefined}>
-            {dictionary.nav.aquashot}
-          </a>
+          {
+            APP_SLUGS.map((slug) => (
+              <a class="nav-app" href={pagePath(language, slug)} aria-current={page === slug ? "page" : undefined}>
+                {dictionary.nav[slug]}
+              </a>
+            ))
+          }
           <a
             class="language-link"
             href={otherLanguagePath}

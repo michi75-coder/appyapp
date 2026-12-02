@@ -50,6 +50,23 @@ export const apps: Record<AppSlug, AppInfo> = {
       "10-sleep",
     ],
   },
+  zapproof: {
+    name: "ZapProof",
+    appStoreUrl: "https://apps.apple.com/app/id6839283810",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.ncoulon.zapproof",
+    icon: imageAt("zapproof/icon.png"),
+    storeShots: [
+      "01-home",
+      "02-verdict",
+      "03-checking",
+      "04-qr-code",
+      "05-email-home",
+      "06-email-camille",
+      "07-guide-dashboard",
+      "08-guide-exemple-1",
+      "09-summary-dashboard",
+    ],
+  },
 };
 
 /** A raw screen of the app, as the phone shows it. */
