@@ -86,7 +86,9 @@ const WINDOWS: [number, number][] = [[349, 696], [361, 728], [361, 744], [393, 7
     height: 100vh;
     height: 100svh;
     overflow: hidden;
-    background: linear-gradient(to bottom, var(--sky-top) 0%, var(--sky-bottom) 78%);
+    /* Ends on the page's own night: Safari on iPhone tints its toolbar with the colour at the
+       bottom edge of a sticky element, and kept the dusk rose over the whole page. */
+    background: linear-gradient(to bottom, var(--sky-top) 0%, var(--sky-bottom) 78%, var(--night) 100%);
   }
   .sky-art {
     position: absolute;
