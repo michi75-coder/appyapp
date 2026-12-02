@@ -2,7 +2,7 @@
 import { Image } from "astro:assets";
 
 import { apps } from "../data/apps";
-import { dictionaries, type Language, pagePath } from "../i18n";
+import { APP_SLUGS, dictionaries, type Language, pagePath } from "../i18n";
 import Base from "../layouts/Base.astro";
 import Chapter from "./Chapter.astro";
 import SkyHero from "./SkyHero.astro";
@@ -20,6 +20,7 @@ const { home } = dictionary;
   <Chapter app="sunory" language={language} />
   <WaterBridge language={language} />
   <Chapter app="aquashot" language={language} isPhoneOnRight />
+  <Chapter app="zapproof" language={language} />
 
   <section class="closing" aria-labelledby="closing-title">
     <div class="wrap closing-inner">
@@ -27,7 +28,7 @@ const { home } = dictionary;
       <p>{home.closingText}</p>
       <ul class="closing-apps">
         {
-          (["sunory", "aquashot"] as const).map((app) => (
+          APP_SLUGS.map((app) => (
             <li>
               <a href={pagePath(language, app)}>
                 <Image src={apps[app].icon} alt="" width={64} height={64} />

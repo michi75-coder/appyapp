@@ -3,7 +3,7 @@ import { Image } from "astro:assets";
 
 import { apps, screenImage, storeShotImage, sunoryPhoto } from "../data/apps";
 import { CONTACT_EMAIL, contactMailto } from "../data/site";
-import { type AppSlug, dictionaries, type Language, pagePath } from "../i18n";
+import { APP_SLUGS, type AppSlug, dictionaries, type Language, pagePath } from "../i18n";
 import Base from "../layouts/Base.astro";
 import Phone from "./Phone.astro";
 import StoreButtons from "./StoreButtons.astro";
@@ -14,7 +14,7 @@ const { app, language } = Astro.props;
 const dictionary = dictionaries[language];
 const appText = dictionary[app];
 const { name, icon, storeShots } = apps[app];
-const otherApp: AppSlug = app === "sunory" ? "aquashot" : "sunory";
+const otherApps = APP_SLUGS.filter((slug) => slug !== app);
 const firstStep = appText.steps[0];
 const heroScreens = firstStep
   ? [{ key: firstStep.screen, image: screenImage(app, language, firstStep.screen), alt: firstStep.title }]
@@ -137,7 +137,7 @@ const nextLabel = language === "fr" ? "Images suivantes" : "Next pictures";
             <a href={supportUrl} target={supportUrl.startsWith("mailto:") ? undefined : "_blank"} rel="noopener">
               {dictionary.footer.support}
             </a>
-            <a href={pagePath(language, otherApp)}>{apps[otherApp].name}</a>
+            {otherApps.map((other) => <a href={pagePath(language, other)}>{apps[other].name}</a>)}
           </p>
         </div>
       </div>
@@ -154,6 +154,10 @@ const nextLabel = language === "fr" ? "Images suivantes" : "Next pictures";
     --accent: var(--lagoon);
     --ground: var(--abyss);
   }
+  .app-zapproof {
+    --accent: var(--emerald);
+    --ground: var(--ink);
+  }
   .app-page {
     background: var(--ground);
   }
@@ -166,6 +170,11 @@ const nextLabel = language === "fr" ? "Images suivantes" : "Next pictures";
     background:
       radial-gradient(55rem 35rem at 15% 20%, rgba(108, 85, 224, 0.3), transparent 65%),
       radial-gradient(45rem 30rem at 90% 70%, rgba(95, 184, 255, 0.16), transparent 60%);
+  }
+  .app-zapproof .app-hero {
+    background:
+      radial-gradient(50rem 32rem at 80% 15%, rgba(79, 169, 138, 0.22), transparent 65%),
+      radial-gradient(40rem 28rem at 10% 90%, rgba(79, 169, 138, 0.1), transparent 60%);
   }
   .app-hero-photo {
     position: absolute;
